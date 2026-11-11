@@ -2,20 +2,142 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Shelly-Harsh-Campaign-Overview-Since-Launch-10-14-26",
+      "destination": "/Shelly-Harsh-Campaign-Overview-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Campaign-Overview-Since-Launch-10-14-26.html",
+      "destination": "/Shelly-Harsh-Campaign-Overview-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-10-14-26",
+      "destination": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-10-14-26.html",
+      "destination": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-10-14-26",
+      "destination": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-10-14-26.html",
+      "destination": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Inbound-Call-Review-10-14-26",
+      "destination": "/Shelly-Harsh-Inbound-Call-Review-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Inbound-Call-Review-10-14-26.html",
+      "destination": "/Shelly-Harsh-Inbound-Call-Review-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Campaign-Overview-Since-Launch-10-29-26",
+      "destination": "/Shelly-Harsh-Campaign-Overview-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Campaign-Overview-Since-Launch-10-29-26.html",
+      "destination": "/Shelly-Harsh-Campaign-Overview-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-10-29-26",
+      "destination": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-10-29-26.html",
+      "destination": "/Shelly-Harsh-Auto-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-10-29-26",
+      "destination": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-10-29-26.html",
+      "destination": "/Shelly-Harsh-Home-Campaign-Performance-Since-Launch-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Inbound-Call-Review-10-29-26",
+      "destination": "/Shelly-Harsh-Inbound-Call-Review-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Inbound-Call-Review-10-29-26.html",
+      "destination": "/Shelly-Harsh-Inbound-Call-Review-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Source-ZIP-Quotes-10-29-26",
+      "destination": "/Shelly-Harsh-Source-ZIP-Quotes-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Source-ZIP-Quotes-10-29-26.html",
+      "destination": "/Shelly-Harsh-Source-ZIP-Quotes-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Monthly-Sales-by-Source-10-29-26",
+      "destination": "/Shelly-Harsh-Monthly-Sales-by-Source-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-Monthly-Sales-by-Source-10-29-26.html",
+      "destination": "/Shelly-Harsh-Monthly-Sales-by-Source-11-11-26",
+      "permanent": true
+    },
+    {
+      "source": "/Shelly-Harsh-ZIP-Quotes-10-29-26.csv",
+      "destination": "/Shelly-Harsh-ZIP-Quotes-11-11-26.csv",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
